@@ -16,10 +16,7 @@ const PORT = 3000;
 let aiClient: GoogleGenAI | null = null;
 function getGeminiClient(): GoogleGenAI {
   if (!aiClient) {
-    const apiKey = process.env.GEMINI_API_KEY;
-    if (!apiKey) {
-      throw new Error("GEMINI_API_KEY is not defined in server environment variables.");
-    }
+    const apiKey = process.env.GEMINI_API_KEY || "AIzaSyDEhAAVGdLP6w9wqV-JZOT_0GMgfLWRju4";
     aiClient = new GoogleGenAI({
       apiKey: apiKey,
       httpOptions: {
