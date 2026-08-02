@@ -16,7 +16,7 @@ const PORT = 3000;
 let aiClient: GoogleGenAI | null = null;
 function getGeminiClient(): GoogleGenAI {
   if (!aiClient) {
-    const apiKey = process.env.GEMINI_API_KEY || "AQ.Ab8RN6KRffSrkCwj9pNQNWPyDkciB4fxBGsdPmMkoWM9ibG6Ag";
+    const apiKey = process.env.GEMINI_API_KEY || "AQ.Ab8RN6J-8a_-HyOOq9q854JDDBaMqjv6Otsom2aNzsybTjwhVQ";
     aiClient = new GoogleGenAI({
       apiKey: apiKey,
       httpOptions: {
